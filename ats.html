@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume Match</title>
+<link rel="stylesheet" href="paper.css">
+<style>
+body{font:16px system-ui;background:#f6f7f9;color:#1a1a1a;max-width:760px;margin:auto;padding:20px 16px 60px}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:15px;margin:22px 0 6px}a{color:#2563eb}
+p.sub{color:#667;margin:0 0 12px}textarea,input{width:100%;box-sizing:border-box;padding:10px;border:1px solid #dde;border-radius:10px;font:14px system-ui}
+textarea{height:170px;resize:vertical}
+.score{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #e6e8ec;border-radius:12px;padding:14px;margin-top:12px}
+.num{font-size:40px;font-weight:700;min-width:96px}.good{color:#16a34a}.mid{color:#d97706}.low{color:#dc2626}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chip{padding:4px 10px;border-radius:99px;font-size:13px;border:1px solid #cfe9d6;background:#ecf9ef}
+.chip.miss{border-color:#f3d2d2;background:#fdeeee;cursor:pointer}.chip.miss.on{background:#2563eb;color:#fff;border-color:#2563eb}
+button{background:#2563eb;color:#fff;border:0;border-radius:9px;padding:11px 16px;font:15px system-ui;margin:8px 8px 0 0}
+button.gray{background:#667}button:disabled{opacity:.5}
+#sheetwrap{margin:18px auto 0;width:816px}@media print{#app{display:none!important}#sheetwrap{zoom:1!important;margin:0!important}body{padding:0!important;margin:0!important;max-width:none!important;background:#fff!important}@page{size:letter;margin:0}}
+.links{display:flex;gap:8px;margin-top:8px}.links input{flex:1}
+.note{font-size:13px;color:#667;margin:6px 0}#msg{color:#b45309;font-size:14px;margin-top:8px}
+</style>
+<div id="app"><h1>Resume Match</h1><p class="sub"><a href="index.html">&larr; Jobs</a> &middot; <span id="jobname">Paste a job description below</span></p>
+
+<h2>1. Your resume (saved only in this browser)</h2>
+<textarea id="resume" placeholder="Paste your resume text"></textarea>
+<h2>2. The job description</h2>
+<textarea id="jd" placeholder="Paste the job description, or open this page from a job in your list"></textarea>
+
+<div class="score"><div class="num" id="score">--</div><div><b>Keyword match</b><div class="note">An estimate from the job's keywords. Real ATS systems mostly don't give a score, so use this as a guide.</div></div></div>
+<h2>Keywords you already cover</h2><div class="chips" id="have"></div>
+<h2>Missing keywords <span class="note">- tap the ones you truly have experience with</span></h2><div class="chips" id="miss"></div>
+
+<button id="tailor">Tailor with AI</button><button class="gray" id="plain">PDF of my resume as is</button><button class="gray" id="keybtn">API key</button>
+<div id="msg"></div>
+<div id="out" hidden>
+<h2>Your tailored resume <span id="newscore"></span></h2>
+<p class="note">It is shown below in the same layout as your original. Tap the page to fix any word. Read every line before you send it.</p>
+<div id="fitwarn" class="note" style="color:#b45309"></div>
+<div class="links"><input id="li" placeholder="Your LinkedIn URL (optional)"><input id="gh" placeholder="Your GitHub URL (optional)"></div>
+<button id="pdf">Download PDF</button><button class="gray" id="rescore">Re-score</button>
+<p class="note">Download PDF opens your print screen. Choose "Save as PDF" and turn headers and footers off.</p>
+</div></div>
+<div id="sheetwrap" hidden><div id="sheet" contenteditable="true" spellcheck="false"></div></div>
+<script src="paper.js"></script>
+<script src="match.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const store={get:k=>{try{return localStorage.getItem(k)||""}catch(e){return ""}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+let confirmed=new Set();
+function chips(el,list,cls){el.replaceChildren(...list.map(k=>{const c=document.createElement("span");c.className="chip "+(cls||"");c.textContent=k;
+  if(cls==="miss"){if(confirmed.has(k))c.classList.add("on");c.onclick=()=>{confirmed.has(k)?confirmed.delete(k):confirmed.add(k);c.classList.toggle("on")}}return c}))}
+function show(el,r){el.textContent=r.pct+"%";el.className="num "+(r.pct>=90?"good":r.pct>=70?"mid":"low")}
+function run(){
+  store.set("resume",$("resume").value);
+  const kw=keywords($("jd").value);if(!kw.length||!$("resume").value.trim()){$("score").textContent="--";$("score").className="num";chips($("have"),[]);chips($("miss"),[],"miss");return}
+  const r=score($("resume").value,kw);show($("score"),r);chips($("have"),r.have);chips($("miss"),r.miss,"miss");
+}
+let current=null,company="";
+const SCHEMA=`{"name":"","contact":["phone","email","LinkedIn","GitHub"],"summary":"","experience":[{"title":"","org":"","dates":"","bullets":[""]}],"skills":[{"label":"","items":""}],"projects":[{"name":"","tech":"","bullets":[""]}],"research":[{"name":"","tech":"","bullets":[""]}],"education":[{"degree":"","school":"","dates":"","extras":[""]}]}`;
+function links(){return{linkedin:$("li").value.trim(),github:$("gh").value.trim()}}
+async function draw(){
+  await Promise.all(["400 10pt LM","700 10pt LM","italic 10pt LM","700 20pt LMName"].map(f=>document.fonts.load(f)));
+  const ok=window.renderResume($("sheet"),current,links());
+  $("fitwarn").textContent=ok?"":"This is longer than one page. Edit the page to shorten some bullets.";
+  $("sheetwrap").hidden=false;$("out").hidden=false;
+  $("sheetwrap").style.zoom=Math.min(1,(Math.min(innerWidth,760)-32)/816);
+  rescore();
+}
+async function build(asis){
+  const key=store.get("akey");if(!key){$("msg").textContent="Tap API key first and paste your Anthropic key.";return}
+  if(!$("resume").value.trim()||(!asis&&!$("jd").value.trim())){$("msg").textContent=asis?"Paste your resume first.":"Add your resume and the job description first.";return}
+  $("tailor").disabled=$("plain").disabled=true;$("msg").textContent=asis?"Formatting...":"Tailoring...";
+  const extra=[...confirmed].join(", ")||"none";
+  const task=asis?`Convert the RESUME into the JSON format below. Change nothing: keep every word, number and bullet exactly as written.`
+  :`Rewrite the RESUME so it matches the JOB DESCRIPTION better for applicant tracking systems, and return it in the JSON format below.
+
+Strict rules:
+- Use ONLY facts already in the resume, plus these extra skills the candidate confirms they truly have: ${extra}.
+- Never invent employers, titles, dates, degrees, metrics or technologies. Keep every number as is.
+- Reword bullets to use the job's exact keywords where the resume genuinely supports them. Put confirmed extra skills in the skills section only.
+- Reorder bullets and skills so the most relevant come first. It must fit one page: keep roughly the same length as the original.`;
+  const prompt=`${task}
+Mark key technologies, metrics and phrases in **double asterisks**, in the same style as the original resume. Keep the same sections. Leave a section out (empty list) if the resume has none. Output ONLY valid JSON, no code fences, in this shape:
+${SCHEMA}
+${asis?"":"\nJOB DESCRIPTION:\n"+$("jd").value+"\n"}
+RESUME:
+${$("resume").value}`;
+  try{
+    const res=await fetch("https://api.anthropic.com/v1/messages",{method:"POST",headers:{"content-type":"application/json","x-api-key":key,"anthropic-version":"2023-06-01","anthropic-dangerous-direct-browser-access":"true"},
+      body:JSON.stringify({model:"claude-sonnet-5-5",max_tokens:6000,messages:[{role:"user",content:prompt}]})});
+    const d=await res.json();if(!res.ok)throw new Error(d.error?.message||res.status);
+    const t=d.content.map(c=>c.text||"").join("").replace(/^```(?:json)?|```$/gm,"").trim();
+    try{current=JSON.parse(t.slice(t.indexOf("{"),t.lastIndexOf("}")+1))}catch(e){throw new Error("the AI's answer was not in the expected format. Please try again.")}
+    await draw();$("msg").textContent="";
+  }catch(e){$("msg").textContent="That didn't work: "+e.message}
+  $("tailor").disabled=$("plain").disabled=false;
+}
+function rescore(){if(!current)return;const r=score($("sheet").innerText,keywords($("jd").value));
+  $("newscore").textContent=$("jd").value.trim()?"- new match: "+r.pct+"%"+(r.miss.length?" (still missing: "+r.miss.slice(0,8).join(", ")+")":""):""}
+function pdf(){const old=document.title,n=(current&&current.name||"Resume").replace(/\s+/g,"_");
+  document.title=n+"_Resume"+(company?"_"+company.replace(/\W+/g,""):"");window.print();setTimeout(()=>document.title=old,500)}
+$("resume").value=store.get("resume");$("resume").oninput=$("jd").oninput=run;$("tailor").onclick=()=>build(false);$("plain").onclick=()=>build(true);$("rescore").onclick=rescore;$("pdf").onclick=pdf;
+$("li").value=store.get("li");$("gh").value=store.get("gh");$("li").oninput=$("gh").oninput=()=>{store.set("li",$("li").value);store.set("gh",$("gh").value);if(current)draw()};
+$("keybtn").onclick=()=>{const k=prompt("Paste your Anthropic API key. It is saved only in this browser.",store.get("akey"));if(k!==null)store.set("akey",k.trim())};
+const u=new URLSearchParams(location.search).get("u");
+if(u)Promise.all([fetch("jobs.json").then(r=>r.json()),fetch("descs.json").then(r=>r.json())]).then(([jobs,descs])=>{
+  const j=jobs.find(x=>x.url===u);if(j){company=j.company;const s=$("jobname");s.textContent="";const a=document.createElement("a");a.textContent=j.title+" at "+j.company;
+    if(/^https:\/\//.test(j.url))a.href=j.url;a.target="_blank";a.rel="noopener";s.append(a)}
+  $("jd").value=descs[u]||"";run()}).catch(()=>{});
+run();
+</script></html>

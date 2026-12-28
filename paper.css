@@ -1,0 +1,23 @@
+@font-face{font-family:"LM";src:url(fonts/lm-regular.woff) format("woff");font-weight:400;font-style:normal}
+@font-face{font-family:"LM";src:url(fonts/lm-bold.woff) format("woff");font-weight:700;font-style:normal}
+@font-face{font-family:"LM";src:url(fonts/lm-italic.woff) format("woff");font-weight:400;font-style:italic}
+@font-face{font-family:"LM";src:url(fonts/lm-bolditalic.woff) format("woff");font-weight:700;font-style:italic}
+@font-face{font-family:"LMName";src:url(fonts/lm-name.woff) format("woff");font-weight:700}
+.paper{width:8.5in;min-height:11in;box-sizing:border-box;padding:.12in .25in .1in;background:#fff;color:#000;
+  font:var(--fs,10pt)/1.25 "LM","Latin Modern Roman","CMU Serif","Times New Roman",serif;text-align:justify;word-spacing:-.03em;outline:none}
+.paper *{margin:0;padding:0;box-sizing:border-box}
+.paper a{color:inherit;text-decoration:none}
+.paper .name{font:700 1.72em/1.2 "LMName","LM",serif;text-align:center;letter-spacing:.01em}
+.paper .contact{text-align:center;font-size:1em;margin-bottom:1.3em}
+.paper h2{font-weight:400;font-size:.92em;text-transform:uppercase;letter-spacing:.03em;border-bottom:.6pt solid #000;margin:.5em 0 .12em;line-height:1.25;padding-bottom:.02em}
+.paper .row{display:flex;justify-content:space-between;align-items:baseline;gap:1em}
+.paper .row .r{white-space:nowrap}
+.paper .row .tech{font-style:italic;font-size:.86em;text-align:right}
+.paper .head{margin-top:.2em}
+.paper ul{list-style:none;margin:0}
+.paper li{position:relative;padding-left:.1in;margin-left:.075in}
+.paper li::before{content:"\2022";position:absolute;left:0}
+.paper .skills{display:grid;grid-template-columns:1.95in 1fr;row-gap:0}
+.paper .skills b{display:block}.paper .skills span{font-size:.95em;text-align:left;word-spacing:0}.paper .contact,.paper .name,.paper .row,.paper h2{text-align:left;word-spacing:0}.paper .name,.paper .contact{text-align:center}
+.paper .extras{padding-left:.075in}.paper .extras span{margin-right:.6em}.paper .extras span::before{content:"\2022\00a0 "}
+.paper .sec p{margin:0}

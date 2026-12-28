@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Job Finder</title>
+<style>
+:root{--ink:#14201c;--green:#16362d;--mut:#6b7570;--line:#e8eae8;--bg:#f7f7f5}
+*{box-sizing:border-box}body{margin:0;font:14px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:inherit;text-decoration:none}button,select,input{font:inherit}
+.app{display:grid;grid-template-columns:224px 1fr;min-height:100vh}
+aside{background:#fff;border-right:1px solid var(--line);padding:18px 14px;display:flex;flex-direction:column;gap:4px;position:sticky;top:0;height:100vh}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;margin:0 6px 18px}
+.logo i{width:28px;height:28px;border-radius:8px;background:var(--green);color:#fff;display:grid;place-items:center;font-style:normal;font-size:15px}
+.nav{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:9px;color:#3c4742;cursor:pointer;border:0;background:none;text-align:left;width:100%}
+.nav:hover{background:#f1f2f0}.nav.on{background:#eceeec;font-weight:600;color:var(--ink)}
+.nav b{margin-left:auto;font-size:12px;background:#e3f3ea;color:#1b6b45;border-radius:99px;padding:0 8px}
+.sp{flex:1}.card-dark{background:var(--green);color:#fff;border-radius:12px;padding:12px 14px;font-size:13px}
+.card-dark small{opacity:.75;display:block}
+main{padding:18px 26px 50px;min-width:0}
+.top{display:flex;align-items:center;gap:14px;margin-bottom:18px}.top h1{font-size:19px;margin:0}
+.search{flex:1;max-width:520px;background:#efefed;border:0;border-radius:99px;padding:10px 16px;outline:none}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;padding:5px 11px;border-radius:99px;background:#e3f3ea;color:#17673f;white-space:nowrap}
+.pill.warn{background:#fdf0d5;color:#8a5a00}.pill.bad{background:#fde3e3;color:#a12626}
+h2{font-size:14px;margin:0 0 10px;display:flex;justify-content:space-between;align-items:baseline}h2 a{font-weight:400;color:var(--mut);font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}
+.mc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px}
+.mc .t{border-radius:10px;padding:10px 12px;min-height:84px;display:flex;justify-content:space-between;gap:8px}
+.mc small{color:#555;display:block;font-size:12px}.mc strong{font-size:14px;line-height:1.25;display:block;margin-top:2px}
+.ring{--p:0;width:38px;height:38px;border-radius:50%;flex:none;background:conic-gradient(var(--green) calc(var(--p)*1%),rgba(0,0,0,.12) 0);display:grid;place-items:center;font-size:11px;font-weight:700}
+.ring span{background:#fff;width:30px;height:30px;border-radius:50%;display:grid;place-items:center}
+.mc .f{display:flex;align-items:center;justify-content:space-between;padding:8px 4px 2px;gap:8px;color:var(--mut);font-size:12.5px}
+.btn{background:var(--green);color:#fff;border:0;border-radius:99px;padding:7px 16px;cursor:pointer;font-weight:500;white-space:nowrap}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}.btn.sm{padding:5px 11px;font-size:12.5px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:5px 13px;cursor:pointer;color:#3c4742;font-size:13px}
+.chip.on{background:var(--green);color:#fff;border-color:var(--green)}
+select{border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 12px;color:#3c4742}
+.table{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.r{display:grid;grid-template-columns:minmax(0,2.5fr) 1.1fr .8fr .6fr 2.3fr;gap:12px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
+.r.h{border-top:0;color:var(--mut);font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;padding:11px 16px;background:#fcfcfb}
+.r:not(.h):hover{background:#fafaf8}
+.pos{display:flex;gap:12px;align-items:center;min-width:0}.logo2{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;font-weight:700;color:#fff;flex:none}
+.pos div{min-width:0}.pos b,.pos span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pos span{color:var(--mut);font-size:12.5px}
+.sal{font-weight:600}.none{color:#b0b6b2;font-weight:400}
+.act{display:flex;gap:6px;justify-content:flex-end;align-items:center;flex-wrap:wrap}
+.st{font-size:12px;padding:3px 9px;border-radius:99px}.st.opened{background:#fdf0d5;color:#8a5a00}.st.applied{background:#e3f3ea;color:#17673f}.st.skipped{background:#eee;color:#777}
+.mt{font-weight:600}.mt.hi{color:#17673f}.mt.lo{color:#9a6b00}
+.empty{padding:44px;text-align:center;color:var(--mut)}
+.row-skipped{opacity:.5}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{position:static;height:auto;flex-direction:row;flex-wrap:wrap;padding:10px;align-items:center}.logo{margin:0 8px 0 0}.sp,.card-dark{display:none}
+ .nav{width:auto;padding:7px 11px}main{padding:14px 12px 40px}.cards{grid-template-columns:1fr 1fr}
+ .r{grid-template-columns:1fr auto;row-gap:6px}.r.h{display:none}.r>.pos{grid-column:1/-1}.act{grid-column:1/-1;justify-content:flex-start}.top{flex-wrap:wrap}.search{max-width:none;order:3;flex-basis:100%}}
+</style>
+<div class="app">
+<aside>
+  <div class="logo"><i>J</i>Job Finder</div>
+  <button class="nav on" data-view="all">Jobs <b id="n-all">0</b></button>
+  <button class="nav" data-view="new">New <b id="n-new">0</b></button>
+  <button class="nav" data-view="applied">Applied <b id="n-applied">0</b></button>
+  <a class="nav" href="ats.html">Resume tool</a>
+  <div class="sp"></div>
+  <div class="card-dark"><b id="live">Checking...</b><small id="live2"></small></div>
+</aside>
+<main>
+  <div class="top"><h1>Jobs</h1><input class="search" id="q" placeholder="Search by title, company, city..."><span class="pill" id="fresh">...</span></div>
+  <section id="top"><h2><span id="toptitle">Newest jobs</span><a href="ats.html">Add your resume to see match % &rsaquo;</a></h2><div class="cards" id="cards"></div></section>
+  <h2><span id="count">All jobs</span></h2>
+  <div class="bar">
+    <select id="sort"><option value="new">Sort: Newest</option><option value="hi">Sort: Highest salary</option><option value="lo">Sort: Lowest salary</option><option value="match">Sort: Best resume match</option></select>
+    <select id="min"><option value="0">Any salary</option><option value="100000">$100k+</option><option value="130000">$130k+</option><option value="160000">$160k+</option><option value="200000">$200k+</option></select>
+    <select id="when"><option value="0">Posted: any time</option><option value="1">Last 24 hours</option><option value="3">Last 3 days</option></select>
+    <button class="chip" id="remote">Remote</button><button class="chip" id="hasSal">Salary listed</button><button class="chip" id="hideSkipped">Hide skipped</button>
+  </div>
+  <div class="table" id="table"></div>
+</main></div>
+<script src="match.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const S={get:(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let jobs=[],descs=null,status=S.get("jobstatus",{}),view="all",match={},resume="";
+try{resume=localStorage.getItem("resume")||""}catch(e){}
+const flags={remote:false,hasSal:false,hideSkipped:true};
+const el=(t,txt,cls)=>{const e=document.createElement(t);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
+const when=j=>new Date(j.posted||j.found).getTime();
+function ago(t){const m=Math.max(0,Math.round((Date.now()-t)/6e4));return m<60?m+"m ago":m<1440?Math.round(m/60)+"h ago":Math.round(m/1440)+"d ago"}
+const k=n=>"$"+Math.round(n/1000)+"k";
+const salTxt=j=>j.salary_min?(j.salary_max>j.salary_min?k(j.salary_min)+" – "+k(j.salary_max):k(j.salary_min)):"";
+const hue=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))%360;return h};
+const name=c=>c.replace(/[-_]/g," ").replace(/\b\w/g,x=>x.toUpperCase());
+const PASTEL=["#fdf3c8","#d8f5e5","#e8e5ff","#fde2e2"];
+function visible(){
+  const q=$("q").value.toLowerCase(),min=+$("min").value,days=+$("when").value;
+  return jobs.filter(j=>{
+    const st=status[j.url]||"";
+    if(view==="applied"&&st!=="applied")return false;
+    if(view==="new"&&st)return false;
+    if(flags.hideSkipped&&st==="skipped"&&view!=="applied")return false;
+    if(q&&!(j.title+" "+j.company+" "+j.location).toLowerCase().includes(q))return false;
+    if(flags.remote&&!/remote/i.test(j.location))return false;
+    if(flags.hasSal&&!j.salary_min)return false;
+    if(min&&!((j.salary_max||0)>=min))return false;
+    if(days&&Date.now()-when(j)>days*864e5)return false;
+    return true});
+}
+function sorted(list){
+  const s=$("sort").value,v=j=>j.salary_max||j.salary_min||0;
+  return [...list].sort((a,b)=>s==="hi"?(v(b)-v(a))||(when(b)-when(a)):s==="lo"?((v(a)||1e12)-(v(b)||1e12))||(when(b)-when(a)):
+    s==="match"?((match[b.url]??-1)-(match[a.url]??-1))||(when(b)-when(a)):when(b)-when(a));
+}
+function setStatus(j,s){if(s)status[j.url]=s;else delete status[j.url];S.set("jobstatus",status);draw()}
+function draw(){
+  const list=sorted(visible());
+  $("count").textContent=({all:"All jobs",new:"New jobs",applied:"Applied"})[view]+" · "+list.length;
+  const c=n=>jobs.filter(n).length;
+  $("n-all").textContent=jobs.length;$("n-new").textContent=c(j=>!status[j.url]);$("n-applied").textContent=c(j=>status[j.url]==="applied");
+  // top cards
+  const hasM=Object.keys(match).length>0;
+  const top=hasM?[...visible()].sort((a,b)=>(match[b.url]??-1)-(match[a.url]??-1)).slice(0,4):sorted(visible()).slice(0,4);
+  $("toptitle").textContent=hasM?"Top job matches":"Newest jobs";
+  document.querySelector("#top h2 a").hidden=!!resume;
+  $("cards").replaceChildren(...top.map((j,i)=>{
+    const card=el("div",null,"mc"),t=el("div",null,"t");t.style.background=PASTEL[i%4];
+    const d=el("div");d.append(el("small",name(j.company)),el("strong",j.title));t.append(d);
+    if(match[j.url]!=null){const r=el("div",null,"ring");r.style.setProperty("--p",match[j.url]);r.append(el("span",match[j.url]+"%"));t.append(r)}
+    else if(salTxt(j)){t.append(el("small",salTxt(j)))}
+    const f=el("div",null,"f");f.append(el("span",ago(when(j))),applyBtn(j));card.append(t,f);return card}));
+  $("top").hidden=!top.length;
+  // table
+  const h=el("div",null,"r h");["Position","Salary","Posted","Match",""].forEach(x=>h.append(el("div",x)));
+  const rows=list.slice(0,300).map(j=>{
+    const st=status[j.url]||"",r=el("div",null,"r"+(st==="skipped"?" row-skipped":""));
+    const p=el("div",null,"pos"),lg=el("div",name(j.company)[0]||"?","logo2");lg.style.background=`hsl(${hue(j.company)} 45% 42%)`;
+    const d=el("div");d.append(el("b",j.title),el("span",[name(j.company),j.location].filter(Boolean).join(" · ")));p.append(lg,d);
+    const s=el("div",salTxt(j)||"—","sal"+(salTxt(j)?"":" none"));
+    const w=el("div",ago(when(j)));w.title=j.posted?"Posted":"Found by this app";
+    const m=el("div",match[j.url]!=null?match[j.url]+"%":"—","mt"+(match[j.url]>=80?" hi":match[j.url]<60?" lo":""));
+    const a=el("div",null,"act");
+    if(st)a.append(el("span",({opened:"Opened",applied:"Applied",skipped:"Skipped"})[st],"st "+st));
+    const tl=el("a","Tailor","btn ghost sm");tl.href="ats.html?u="+encodeURIComponent(j.url);
+    a.append(tl,applyBtn(j));
+    if(st!=="applied"){const b=el("button","Mark applied","btn ghost sm");b.onclick=()=>setStatus(j,"applied");a.append(b)}
+    const sk=el("button",st==="skipped"?"Restore":"Skip","btn ghost sm");sk.onclick=()=>setStatus(j,st==="skipped"?"":"skipped");a.append(sk);
+    r.append(p,s,w,m,a);return r});
+  $("table").replaceChildren(h,...(rows.length?rows:[el("div","No jobs match these filters yet. New ones appear here automatically.","empty")]));
+}
+function applyBtn(j){const a=el("a","Apply","btn sm");if(/^https:\/\//.test(j.url))a.href=j.url;a.target="_blank";a.rel="noopener";
+  a.onclick=()=>{if(!status[j.url]){status[j.url]="opened";S.set("jobstatus",status);setTimeout(draw)}};return a}
+// match % (only when a resume was saved in the resume tool)
+async function computeMatch(){
+  if(!resume.trim())return;
+  try{if(!descs)descs=await fetch("descs.json?"+Date.now()).then(r=>r.json())}catch(e){return}
+  const todo=jobs.filter(j=>match[j.url]==null&&descs[j.url]);
+  for(let i=0;i<todo.length;i+=20){
+    todo.slice(i,i+20).forEach(j=>{const kw=keywords(descs[j.url]);if(kw.length)match[j.url]=score(resume,kw).pct});
+    await new Promise(r=>setTimeout(r));
+  }
+  draw();
+}
+function fresh(st){
+  const m=Math.round((Date.now()-new Date(st.checked))/6e4),p=$("fresh");
+  p.textContent="Checked "+(m<1?"just now":m+" min ago");p.className="pill"+(m>30?" bad":m>15?" warn":"");
+  $("live").textContent=m>30?"Checks are delayed":"Watching "+st.boards.toLocaleString()+" boards";
+  $("live2").textContent="Last check "+m+" min ago · "+st.new+" new";
+}
+async function load(){
+  try{jobs=await fetch("jobs.json?"+Date.now()).then(r=>r.json())}catch(e){$("count").textContent="Couldn't load jobs";return}
+  try{fresh(await fetch("status.json?"+Date.now()).then(r=>r.json()))}catch(e){$("fresh").textContent="Not checked yet"}
+  draw();computeMatch();
+}
+document.querySelectorAll(".nav[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view;document.querySelectorAll(".nav").forEach(x=>x.classList.toggle("on",x===b));draw()});
+["q","sort","min","when"].forEach(i=>$(i).oninput=draw);
+[["remote","remote"],["hasSal","hasSal"],["hideSkipped","hideSkipped"]].forEach(([id,f])=>{const b=$(id);b.classList.toggle("on",flags[f]);b.onclick=()=>{flags[f]=!flags[f];b.classList.toggle("on",flags[f]);draw()}});
+load();setInterval(load,60000);
+</script></html>
