@@ -1,0 +1,60 @@
+name: Find jobs
+# Each run stays alive ~50 minutes and checks every 5 minutes. A new run is queued every
+# 20 minutes and waits its turn, so checking continues with no gaps (GitHub's own 5-minute
+# timer is unreliable by itself). New jobs are posted as a comment that notifies you in the
+# GitHub mobile app and by email.
+on:
+  schedule:
+    - cron: "*/20 * * * *"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Only send a test alert"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: find-jobs
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 58
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      GH_TOKEN: ${{ github.token }}
+      OWNER: ${{ github.repository_owner }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Watch for new jobs
+        run: |
+          git config user.name job-bot
+          git config user.email job-bot@users.noreply.github.com
+          notify() {
+            [ -s alert.md ] || return 0
+            { echo "@$OWNER"; echo; tail -n +2 alert.md; } > body.md
+            num=$(gh issue list --state open --search "Job alerts in:title" --json number -q '.[0].number')
+            if [ -z "$num" ]; then
+              num=$(gh issue create --title "Job alerts" --body "New jobs are posted here as comments." | grep -o '[0-9]*$')
+            fi
+            gh issue comment "$num" --body-file body.md || true
+            rm -f alert.md body.md
+          }
+          if [ "${{ inputs.test }}" = "true" ]; then
+            python3 check.py --test-push; notify; exit 0
+          fi
+          end=$(( $(date +%s) + 3000 ))
+          while [ "$(date +%s)" -lt "$end" ]; do
+            start=$(date +%s)
+            python3 check.py || true
+            notify || true
+            git add jobs.json seen.json descs.json status.json
+            if ! git diff --cached --quiet; then
+              git commit -qm "update jobs"
+              git push -q || { git pull -q --rebase && git push -q; } || true
+            fi
+            left=$(( 300 - ( $(date +%s) - start ) ))
+            [ "$left" -gt 0 ] && sleep "$left"
+          done
