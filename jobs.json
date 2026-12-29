@@ -1,5 +1,115 @@
 [
  {
+  "title": "Senior Software Engineer, Data Infrastructure",
+  "location": "San Mateo, CA, United States",
+  "url": "https://careers.roblox.com/jobs/8042572?gh_jid=8042572",
+  "company": "roblox",
+  "posted": null,
+  "found": "2026-12-29T18:55:49+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Full-Stack Engineer",
+  "location": "London / Remote",
+  "url": "https://jobs.ashbyhq.com/algo1/8b45891d-2096-49bf-a599-0ce8e6686ecb/application",
+  "company": "algo1",
+  "posted": "2026-12-29T17:50:15.144+00:00",
+  "found": "2026-12-29T18:55:49+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Machine Learning Engineer",
+  "location": "Boulder / Palo Alto",
+  "url": "https://jobs.ashbyhq.com/greatsky/62063641-2416-4fc7-9c02-1dfa14e57a9e/application",
+  "company": "greatsky",
+  "posted": "2026-12-29T18:47:42.825+00:00",
+  "found": "2026-12-29T18:55:49+00:00",
+  "salary_min": 175000,
+  "salary_max": 290000
+ },
+ {
+  "title": "Product Engineer, Full Stack",
+  "location": "New York",
+  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/f935efdc-75ac-4151-996b-93f56b551241/application",
+  "company": "true-talent-solutions-partners",
+  "posted": "2026-12-29T17:38:53.455+00:00",
+  "found": "2026-12-29T18:55:49+00:00",
+  "salary_min": 170000,
+  "salary_max": 250000
+ },
+ {
+  "title": "Forward Deployed Engineer, Infrastructure",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/35b7b10a-dcfb-46d1-8293-e1816887e691/application",
+  "company": "true-talent-solutions-partners",
+  "posted": "2026-12-29T17:39:58.485+00:00",
+  "found": "2026-12-29T18:55:49+00:00",
+  "salary_min": 200000,
+  "salary_max": 300000
+ },
+ {
+  "title": "Senior Software Engineer",
+  "location": "United States (Remote) / Remote",
+  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/5d148ffc-1262-4472-a20c-38d0973bfa65/application",
+  "company": "true-talent-solutions-partners",
+  "posted": "2026-12-29T17:42:32.603+00:00",
+  "found": "2026-12-29T18:55:49+00:00",
+  "salary_min": 197000,
+  "salary_max": 207000
+ },
+ {
+  "title": "Lead Software Engineer, Platform",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/4f4ad15e-31a8-44d1-aa04-5bfaae3529ee/application",
+  "company": "true-talent-solutions-partners",
+  "posted": "2026-12-29T17:46:08.490+00:00",
+  "found": "2026-12-29T18:55:49+00:00",
+  "salary_min": 220000,
+  "salary_max": 320000
+ },
+ {
+  "title": "Software Engineer, Marketplace",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/58098f4f-5756-4b1a-8374-8c0c555f2a22/application",
+  "company": "true-talent-solutions-partners",
+  "posted": "2026-12-29T17:48:47.646+00:00",
+  "found": "2026-12-29T18:55:49+00:00",
+  "salary_min": 250000,
+  "salary_max": 350000
+ },
+ {
+  "title": "Software Engineer, GTM AI Systems",
+  "location": "NYC or remote",
+  "url": "https://job-boards.eu.greenhouse.io/eonio/jobs/5054474101",
+  "company": "eonio",
+  "posted": null,
+  "found": "2026-12-29T18:55:49+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "AI Engineer",
+  "location": "Austin, Texas, United States, New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/gyde/jobs/4413465009",
+  "company": "gyde",
+  "posted": null,
+  "found": "2026-12-29T18:55:49+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Senior Machine Learning Engineer",
+  "location": "Bellevue; Boca Raton; Boston; New York City",
+  "url": "https://www.compass.com/careers?gh_jid=8521367",
+  "company": "urbancompass",
+  "posted": null,
+  "found": "2026-12-29T18:55:49+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
   "title": "Forward Deployed Engineer",
   "location": "New York / Remote",
   "url": "https://jobs.ashbyhq.com/Clera/f4fa16bf-3e43-409d-9720-ad8311f9df2f/application",
