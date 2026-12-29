@@ -1,5 +1,135 @@
 [
  {
+  "title": "GTM AI Engineer",
+  "location": "San Francisco, CA",
+  "url": "https://boards.greenhouse.io/faire/jobs/8996138002?gh_jid=8996138002",
+  "company": "faire",
+  "posted": "2026-12-29T11:33:37-05:00",
+  "found": "2026-12-29T16:50:15+00:00",
+  "salary_min": 116000,
+  "salary_max": 159500
+ },
+ {
+  "title": "Fullstack Data Engineer",
+  "location": "Americas and West/Central Europe / Remote",
+  "url": "https://jobs.ashbyhq.com/dtact/738ff1d0-3649-46f0-8cf8-aba506e79c4d/application",
+  "company": "dtact",
+  "posted": "2026-12-29T16:39:48.894+00:00",
+  "found": "2026-12-29T16:50:15+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Senior Software Engineer, AI Engineering",
+  "location": "Remote / Remote",
+  "url": "https://jobs.ashbyhq.com/kin/970a5325-5757-4bf8-ae1f-d615a82e679f/application",
+  "company": "kin",
+  "posted": "2026-12-29T16:15:59.109+00:00",
+  "found": "2026-12-29T16:50:15+00:00",
+  "salary_min": 122000,
+  "salary_max": 153000
+ },
+ {
+  "title": "Software Engineer, AI Engineering",
+  "location": "Remote / Remote",
+  "url": "https://jobs.ashbyhq.com/kin/a9d64a00-76b3-446a-a23f-a745d55b306b/application",
+  "company": "kin",
+  "posted": "2026-12-29T16:16:10.932+00:00",
+  "found": "2026-12-29T16:50:15+00:00",
+  "salary_min": 110000,
+  "salary_max": 140000
+ },
+ {
+  "title": "Middle Java Engineer",
+  "location": "Ukraine / Poland / Remote",
+  "url": "https://jobs.ashbyhq.com/patrianna/4c5623d9-2816-4cf8-83c8-64b646fb4f25/application",
+  "company": "patrianna",
+  "posted": "2026-12-29T16:45:29.265+00:00",
+  "found": "2026-12-29T16:50:15+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Founding Full-Stack Engineer (AI & Fintech)",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/06b2779c-4196-4642-9d05-f95f37b6ace8/application",
+  "company": "true-talent-solutions-partners",
+  "posted": "2026-12-29T14:24:51.817+00:00",
+  "found": "2026-12-29T16:50:15+00:00",
+  "salary_min": 160000,
+  "salary_max": 200000
+ },
+ {
+  "title": "Software Engineer, Infrastructure",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/bf6acc5a-dbb7-4596-bf85-2055e5f20d69/application",
+  "company": "true-talent-solutions-partners",
+  "posted": "2026-12-29T14:25:38.046+00:00",
+  "found": "2026-12-29T16:50:15+00:00",
+  "salary_min": 200000,
+  "salary_max": 300000
+ },
+ {
+  "title": "Senior Software Developer, Family Products",
+  "location": "Remote (Canada) / Remote (US) / Remote",
+  "url": "https://jobs.ashbyhq.com/wealthsimple/8e3b93ba-4e96-47eb-8f88-d53bd1b1b225/application",
+  "company": "wealthsimple",
+  "posted": "2026-12-29T16:23:39.776+00:00",
+  "found": "2026-12-29T16:50:15+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Senior Backend Platform Engineer",
+  "location": "Pittsburgh, Pennsylvania, United States",
+  "url": "https://job-boards.greenhouse.io/air/jobs/4571156009",
+  "company": "air",
+  "posted": "2026-12-29T08:56:41-05:00",
+  "found": "2026-12-29T16:50:15+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Associate Forward Deployed Engineer - Delivery",
+  "location": "Remote Israel",
+  "url": "https://job-boards.greenhouse.io/doitintl/jobs/8202661003",
+  "company": "doitintl",
+  "posted": "2026-11-26T06:25:15-05:00",
+  "found": "2026-12-29T16:50:15+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Senior Embedded Software Engineer (Clearance Required)",
+  "location": "Atlanta, GA",
+  "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739077006",
+  "company": "systemstechnologyresearch",
+  "posted": "2026-12-29T09:37:02-05:00",
+  "found": "2026-12-29T16:50:15+00:00",
+  "salary_min": 138000,
+  "salary_max": 190000
+ },
+ {
+  "title": "Senior Embedded Software Engineer (Clearance Required)",
+  "location": "Woburn, MA",
+  "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738940006",
+  "company": "systemstechnologyresearch",
+  "posted": "2026-12-29T09:18:50-05:00",
+  "found": "2026-12-29T16:50:15+00:00",
+  "salary_min": 138000,
+  "salary_max": 190000
+ },
+ {
+  "title": "Sr Software Engineer",
+  "location": "US Remote",
+  "url": "https://job-boards.greenhouse.io/withmeinc/jobs/5453829008",
+  "company": "withmeinc",
+  "posted": "2026-10-21T10:00:33-04:00",
+  "found": "2026-12-29T16:50:15+00:00",
+  "salary_min": 140000,
+  "salary_max": 180000
+ },
+ {
   "title": "AI Engineer, Data/Pipeline",
   "location": "Henderson, Nevada, United States",
   "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4767296005",
