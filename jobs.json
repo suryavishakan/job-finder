@@ -1,5 +1,175 @@
 [
  {
+  "title": "Senior Software Engineer II - Storage",
+  "location": "Remote - Ontario",
+  "url": "https://job-boards.greenhouse.io/honeycomb/jobs/5389582008",
+  "company": "honeycomb",
+  "posted": "2026-10-01T11:40:03-04:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": 250000,
+  "salary_max": 280000
+ },
+ {
+  "title": "Backend Engineer, Trust and Safety",
+  "location": "Americas / Remote",
+  "url": "https://jobs.ashbyhq.com/resend/7da26fc5-1958-43f2-97dd-7df9a8256119/application",
+  "company": "resend",
+  "posted": "2026-12-30T20:22:01.247+00:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": 165000,
+  "salary_max": 220000
+ },
+ {
+  "title": "Backend Engineer, Trust and Safety",
+  "location": "Europe / Remote",
+  "url": "https://jobs.ashbyhq.com/resend/7d39bce5-f081-43e9-b89b-198b91e4f02a/application",
+  "company": "resend",
+  "posted": "2026-12-30T20:23:07.204+00:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": 165000,
+  "salary_max": 220000
+ },
+ {
+  "title": "Applied AI Researcher",
+  "location": "New York / Remote",
+  "url": "https://jobs.ashbyhq.com/Clera/60a4bbd3-9777-4312-b17d-1a402254e492/application",
+  "company": "Clera",
+  "posted": "2026-12-30T17:17:06.109+00:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Senior Software Engineer (Full Stack & Backend)",
+  "location": "New York, NY / Remote",
+  "url": "https://jobs.ashbyhq.com/cloaked/b2d69258-7b81-4c4a-87fd-0ec93fde99ad/application",
+  "company": "cloaked",
+  "posted": "2026-12-30T19:24:26.326+00:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": 180000,
+  "salary_max": 220000
+ },
+ {
+  "title": "Software Engineer, Partner Integrations",
+  "location": "Remote, US / Remote",
+  "url": "https://jobs.ashbyhq.com/horizon3ai/17176038-68a7-458d-a5ed-17ed3b883060/application",
+  "company": "horizon3ai",
+  "posted": "2026-12-30T17:52:31.084+00:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": 148750,
+  "salary_max": 190000
+ },
+ {
+  "title": "Forward Deployed Engineer",
+  "location": "San Francisco / Remote",
+  "url": "https://jobs.ashbyhq.com/stuut-ai/57d9df97-7aff-4f10-981b-348ec9337611/application",
+  "company": "stuut-ai",
+  "posted": "2026-12-30T18:54:05.974+00:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": 170000,
+  "salary_max": 240000
+ },
+ {
+  "title": "Senior AI/ML Engineer",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/f5942c1f-4614-4e1e-935f-f438012b1a7a/application",
+  "company": "true-talent-solutions-partners",
+  "posted": "2026-12-30T17:39:45.799+00:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": 180000,
+  "salary_max": 275000
+ },
+ {
+  "title": "Senior Backend Software Engineer",
+  "location": "New York",
+  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/f557d70e-cf2d-4a59-bf95-7fcd4f5cd31d/application",
+  "company": "true-talent-solutions-partners",
+  "posted": "2026-12-30T17:41:45.699+00:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": 175000,
+  "salary_max": 225000
+ },
+ {
+  "title": "Full-Stack Engineer, Agent Evaluation & Reliability",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/43ce1e0d-478d-4ea0-8f9a-567af1a81914/application",
+  "company": "true-talent-solutions-partners",
+  "posted": "2026-12-30T17:55:26.143+00:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": 120000,
+  "salary_max": 180000
+ },
+ {
+  "title": "Senior Java Developer  - NYC - Fintech",
+  "location": "New York",
+  "url": "https://job-boards.greenhouse.io/adaptivefinancialconsulting/jobs/8324780",
+  "company": "adaptivefinancialconsulting",
+  "posted": "2026-10-28T11:35:17-04:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": 240000,
+  "salary_max": 260000
+ },
+ {
+  "title": "Software Engineer III, Cloud Applications",
+  "location": "San Francisco, CA",
+  "url": "https://nimble.ai/careers?gh_jid=4407974009",
+  "company": "nimblerobotics",
+  "posted": "2026-09-16T07:49:11-04:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Senior Software Engineer",
+  "location": "Remote, US",
+  "url": "https://job-boards.greenhouse.io/nmi/jobs/5452396008",
+  "company": "nmi",
+  "posted": "2026-10-14T12:24:28-04:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": 115000,
+  "salary_max": 130000
+ },
+ {
+  "title": "Sr. Software Engineer (Starlink Regulatory)",
+  "location": "Bastrop, TX",
+  "url": "https://boards.greenhouse.io/spacex/jobs/9003608002?gh_jid=9003608002",
+  "company": "spacex",
+  "posted": "2026-12-30T09:45:28-05:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Senior Machine Learning Engineer",
+  "location": "Remote (US-Based, Some Travel Required)",
+  "url": "https://www.thorn.org/careers/application/?gh_jid=8989754002",
+  "company": "thorn",
+  "posted": "2026-12-16T18:08:34-05:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": 154000,
+  "salary_max": 212750
+ },
+ {
+  "title": "Founding Software Engineer",
+  "location": "Remote",
+  "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+  "company": "Neuroscale AI",
+  "posted": "2026-12-29T16:01:06+00:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": 150000,
+  "salary_max": 200000
+ },
+ {
+  "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+  "company": "NVIDIA",
+  "posted": "2026-12-29T16:00:04+00:00",
+  "found": "2026-12-30T21:02:24+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
   "title": "System Software Engineer",
   "location": "US Only",
   "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
