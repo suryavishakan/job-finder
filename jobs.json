@@ -1,5 +1,85 @@
 [
  {
+  "title": "Infrastructure Software Engineer, Fleet Automation",
+  "location": "Remote - US: Select locations",
+  "url": "https://jobs.dropbox.com/listing/8522670?gh_jid=8522670",
+  "company": "dropbox",
+  "posted": null,
+  "found": "2026-12-31T22:41:50+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Software Engineer - C++",
+  "location": "Chicago, IL",
+  "url": "https://www.akunacapital.com/careers/job/8521561/?gh_jid=8521561",
+  "company": "akunacapital",
+  "posted": null,
+  "found": "2026-12-31T22:41:50+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Software Engineer - C++, Trading Strategies",
+  "location": "Chicago, IL",
+  "url": "https://www.akunacapital.com/careers/job/8521669/?gh_jid=8521669",
+  "company": "akunacapital",
+  "posted": null,
+  "found": "2026-12-31T22:41:50+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Software Engineer - Data Engineering",
+  "location": "Chicago, IL",
+  "url": "https://www.akunacapital.com/careers/job/8521673/?gh_jid=8521673",
+  "company": "akunacapital",
+  "posted": null,
+  "found": "2026-12-31T22:41:50+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Senior Software Engineer, Privacy",
+  "location": "",
+  "url": "https://www.arbeitnow.com/jobs/companies/mozilla/senior-software-engineer-privacy-386548",
+  "company": "mozilla",
+  "posted": "2026-12-31T18:55:30+00:00",
+  "found": "2026-12-31T22:41:50+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Senior Software Engineer, Privacy",
+  "location": "",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/mozilla/senior-software-engineer-privacy-38639",
+  "company": "mozilla",
+  "posted": "2026-12-31T18:55:30+00:00",
+  "found": "2026-12-31T22:41:50+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Senior Software Engineer, Privacy",
+  "location": "",
+  "url": "https://www.arbeitnow.fr/jobs/companies/mozilla/senior-software-engineer-privacy-262058",
+  "company": "mozilla",
+  "posted": "2026-12-31T18:55:30+00:00",
+  "found": "2026-12-31T22:41:50+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Senior Software Engineer, Privacy",
+  "location": "",
+  "url": "https://www.arbeitnow.nl/jobs/companies/mozilla/senior-software-engineer-privacy-265840",
+  "company": "mozilla",
+  "posted": "2026-12-31T18:55:30+00:00",
+  "found": "2026-12-31T22:41:50+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
   "title": "Machine Learning Engineer",
   "location": "San Francisco",
   "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/b2595f02-7259-44e5-9a91-73310735f17a/application",
@@ -1198,15 +1278,5 @@
   "found": "2026-12-29T03:02:08+00:00",
   "salary_min": null,
   "salary_max": null
- },
- {
-  "title": "Forward Deployed Engineer",
-  "location": "San Francisco",
-  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/61718bc8-bc95-41e6-adc8-7797c0487488/application",
-  "company": "true-talent-solutions-partners",
-  "posted": "2026-12-28T20:47:33.713+00:00",
-  "found": "2026-12-28T20:52:41+00:00",
-  "salary_min": 150000,
-  "salary_max": 250000
  }
 ]
