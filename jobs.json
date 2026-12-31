@@ -1,5 +1,65 @@
 [
  {
+  "title": "Software Engineer: Forward Deployed Engineering",
+  "location": "Bristol, UK / Edinburgh / Remote",
+  "url": "https://jobs.ashbyhq.com/kaluza/79cbd3bd-f8c5-42ba-9594-f9dca20c1934/application",
+  "company": "kaluza",
+  "posted": "2026-12-31T15:19:51.575+00:00",
+  "found": "2026-12-31T17:00:25+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
+  "title": "Software Engineer II - Java",
+  "location": "US Remote / Remote",
+  "url": "https://jobs.ashbyhq.com/meridianlink/45fc3e3a-475c-49d9-ab81-6468b8231eff/application",
+  "company": "meridianlink",
+  "posted": "2026-12-31T16:43:59.842+00:00",
+  "found": "2026-12-31T17:00:25+00:00",
+  "salary_min": 84480,
+  "salary_max": 133400
+ },
+ {
+  "title": "Senior Software Engineer, Data Governance (US)",
+  "location": "United States / Remote",
+  "url": "https://jobs.ashbyhq.com/trm-labs/feb81b53-d916-4cb2-b707-7accc85e5e90/application",
+  "company": "trm-labs",
+  "posted": "2026-12-31T15:18:23.221+00:00",
+  "found": "2026-12-31T17:00:25+00:00",
+  "salary_min": 230000,
+  "salary_max": 240000
+ },
+ {
+  "title": "Senior Software Engineer (Backend) - ML and Experimentation",
+  "location": "United States",
+  "url": "https://careers.godaddy/jobs?gh_jid=8008794003",
+  "company": "godaddy",
+  "posted": "2026-12-31T11:03:34-05:00",
+  "found": "2026-12-31T17:00:25+00:00",
+  "salary_min": 130500,
+  "salary_max": 195500
+ },
+ {
+  "title": "AI Engineer",
+  "location": "New York, New York, United States; San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/iconiq/jobs/8516949",
+  "company": "iconiq",
+  "posted": "2026-12-31T10:26:06-05:00",
+  "found": "2026-12-31T17:00:25+00:00",
+  "salary_min": 175000,
+  "salary_max": 200000
+ },
+ {
+  "title": "Software Engineer II",
+  "location": "Remote",
+  "url": "https://octane.co/o/who-we-are/careers/jobs-open?gh_jid=8197643003",
+  "company": "octanelending",
+  "posted": "2026-11-06T10:31:24-05:00",
+  "found": "2026-12-31T17:00:25+00:00",
+  "salary_min": 105000,
+  "salary_max": 130000
+ },
+ {
   "title": "Senior Applied AI Engineer",
   "location": "San Francisco HQ",
   "url": "https://jobs.ashbyhq.com/teera/66b22b80-faf3-45a6-a6c8-02472b3ee18c/application",
