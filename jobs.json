@@ -1,5 +1,15 @@
 [
  {
+  "title": "Forward Deployed Engineer",
+  "location": "San Francisco",
+  "url": "https://jobs.ashbyhq.com/Verne/e8d61490-789c-4912-a445-2095d438a147/application",
+  "company": "Verne",
+  "posted": "2026-01-27T06:05:29.920+00:00",
+  "found": "2027-01-01T03:31:04+00:00",
+  "salary_min": 70000,
+  "salary_max": 90000
+ },
+ {
   "title": "Infrastructure Software Engineer, Fleet Automation",
   "location": "Remote - US: Select locations",
   "url": "https://jobs.dropbox.com/listing/8522670?gh_jid=8522670",
@@ -1158,125 +1168,5 @@
   "found": "2026-12-29T03:32:12+00:00",
   "salary_min": 100000,
   "salary_max": 500000
- },
- {
-  "title": "Full-Stack Engineer (Backend Leaning) - Poland",
-  "location": "Poland / Warsaw / Remote",
-  "url": "https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b/application",
-  "company": "elevenlabs",
-  "posted": "2026-12-28T21:28:35.407+00:00",
-  "found": "2026-12-29T03:02:08+00:00",
-  "salary_min": null,
-  "salary_max": null
- },
- {
-  "title": "Full-Stack Engineer (Front-End Leaning) - Poland",
-  "location": "Poland / Warsaw / Remote",
-  "url": "https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df/application",
-  "company": "elevenlabs",
-  "posted": "2026-12-28T21:28:10.208+00:00",
-  "found": "2026-12-29T03:02:08+00:00",
-  "salary_min": null,
-  "salary_max": null
- },
- {
-  "title": "Sr. Software Engineer - Console Core API",
-  "location": "United States / Portugal / France / United Kingdom / Spain / Germany / Italy / Sweden / Ireland / Remote",
-  "url": "https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a/application",
-  "company": "clickhouse",
-  "posted": "2026-12-28T21:20:53.258+00:00",
-  "found": "2026-12-29T03:02:08+00:00",
-  "salary_min": 175000,
-  "salary_max": 230000
- },
- {
-  "title": "Senior Software Engineer",
-  "location": "San Francisco / New York",
-  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/5a95ec1d-95f9-4812-a50f-3804e0663045/application",
-  "company": "true-talent-solutions-partners",
-  "posted": "2026-12-28T22:46:45.803+00:00",
-  "found": "2026-12-29T03:02:08+00:00",
-  "salary_min": 200000,
-  "salary_max": 240000
- },
- {
-  "title": "Forward Deployed Engineer",
-  "location": "San Francisco",
-  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/584d5e3a-f5f0-4591-a2aa-55f2376b7791/application",
-  "company": "true-talent-solutions-partners",
-  "posted": "2026-12-28T22:45:40.945+00:00",
-  "found": "2026-12-29T03:02:08+00:00",
-  "salary_min": 165000,
-  "salary_max": 250000
- },
- {
-  "title": "Full Stack Developer",
-  "location": "Washington, DC",
-  "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4711113006?gh_jid=4711113006",
-  "company": "accenturefederalservices",
-  "posted": "2026-09-03T16:36:37-04:00",
-  "found": "2026-12-29T03:02:08+00:00",
-  "salary_min": 91300,
-  "salary_max": 184900
- },
- {
-  "title": "Sr. Software Engineer (Corporate Acceleration)",
-  "location": "USA",
-  "url": "https://www.cedar.com/careers/open-roles?gh_jid=8517537",
-  "company": "careportalinc",
-  "posted": "2026-12-28T20:26:06-05:00",
-  "found": "2026-12-29T03:02:08+00:00",
-  "salary_min": 170000,
-  "salary_max": 200000
- },
- {
-  "title": "Senior Backend Engineer",
-  "location": "Austin, Texas, United States; Bozeman, Montana, United States; Denver, Colorado, United States; Kalispell, Montana, United States; Minneapolis, Minnesota, United States; Missoula, Montana, United States; Portland, Oregon, United States; Salt Lake City, Utah, United States",
-  "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4737767006",
-  "company": "onxmaps",
-  "posted": "2026-12-28T17:28:40-05:00",
-  "found": "2026-12-29T03:02:08+00:00",
-  "salary_min": null,
-  "salary_max": null
- },
- {
-  "title": "Senior Software Engineer (Argentina)",
-  "location": "Argentina, Remote",
-  "url": "https://job-boards.greenhouse.io/sezzle/jobs/7541148003",
-  "company": "sezzle",
-  "posted": "2025-11-26T17:51:22-05:00",
-  "found": "2026-12-29T03:02:08+00:00",
-  "salary_min": null,
-  "salary_max": null
- },
- {
-  "title": "Senior Software Engineer (Chile)",
-  "location": "Chile, Remote",
-  "url": "https://job-boards.greenhouse.io/sezzle/jobs/6110211003",
-  "company": "sezzle",
-  "posted": "2024-09-05T13:11:35-04:00",
-  "found": "2026-12-29T03:02:08+00:00",
-  "salary_min": null,
-  "salary_max": null
- },
- {
-  "title": "Senior Software Engineer (Colombia)",
-  "location": "Colombia, Remote",
-  "url": "https://job-boards.greenhouse.io/sezzle/jobs/6110245003",
-  "company": "sezzle",
-  "posted": "2024-09-05T13:26:24-04:00",
-  "found": "2026-12-29T03:02:08+00:00",
-  "salary_min": null,
-  "salary_max": null
- },
- {
-  "title": "Senior Software Engineer,  Database Query Performance (SmithDB)",
-  "location": "Remote",
-  "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-query-performance-smithdb-261772",
-  "company": "LangChain",
-  "posted": "2026-12-28T21:40:14+00:00",
-  "found": "2026-12-29T03:02:08+00:00",
-  "salary_min": null,
-  "salary_max": null
  }
 ]
