@@ -1158,15 +1158,5 @@
   "found": "2026-12-29T11:16:01+00:00",
   "salary_min": null,
   "salary_max": null
- },
- {
-  "title": "Lead Applied AI Engineer, Operations",
-  "location": "Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada",
-  "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5319016007",
-  "company": "tenstorrent",
-  "posted": "2026-12-07T16:13:50-05:00",
-  "found": "2026-12-29T03:32:12+00:00",
-  "salary_min": 100000,
-  "salary_max": 500000
  }
 ]
