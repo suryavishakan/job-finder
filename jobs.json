@@ -1,5 +1,45 @@
 [
  {
+  "title": "Founding Senior Software Engineer | Healthcare",
+  "location": "New York City",
+  "url": "https://jobs.ashbyhq.com/EliseAI/73e01340-fef0-490b-8aec-11aa07806b9d/application",
+  "company": "EliseAI",
+  "posted": "2027-01-01T20:37:44.549+00:00",
+  "found": "2027-01-02T00:55:14+00:00",
+  "salary_min": 240000,
+  "salary_max": 300000
+ },
+ {
+  "title": "Software Engineer (Full Stack and Mobile)",
+  "location": "New York City / San Francisco",
+  "url": "https://jobs.ashbyhq.com/EliseAI/d0f56380-d10a-4774-a6f0-5c6edadf72ce/application",
+  "company": "EliseAI",
+  "posted": "2027-01-01T23:44:54.958+00:00",
+  "found": "2027-01-02T00:55:14+00:00",
+  "salary_min": 230000,
+  "salary_max": 270000
+ },
+ {
+  "title": "Senior Software Engineer (Full Stack)",
+  "location": "New York City / San Francisco",
+  "url": "https://jobs.ashbyhq.com/EliseAI/f00ea573-6bf1-48bb-aca7-47b6817dbf36/application",
+  "company": "EliseAI",
+  "posted": "2027-01-02T00:47:30.557+00:00",
+  "found": "2027-01-02T00:55:14+00:00",
+  "salary_min": 230000,
+  "salary_max": 270000
+ },
+ {
+  "title": "Applied AI Solution Architect (Remote Opportunity)",
+  "location": "US Only",
+  "url": "https://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+  "company": "VetsEZ",
+  "posted": "2026-12-31T20:45:02+00:00",
+  "found": "2027-01-02T00:55:14+00:00",
+  "salary_min": null,
+  "salary_max": null
+ },
+ {
   "title": "Senior Software Engineer",
   "location": "New York City",
   "url": "https://jobs.ashbyhq.com/EliseAI/623e129d-500d-4ec9-99ec-a4798d76621f/application",
@@ -618,255 +658,5 @@
   "found": "2026-12-30T06:44:58+00:00",
   "salary_min": 128000,
   "salary_max": 200000
- },
- {
-  "title": "Software Engineer",
-  "location": "New York, NY",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002",
-  "company": "lyft",
-  "posted": "2026-12-29T19:48:07-05:00",
-  "found": "2026-12-30T00:52:30+00:00",
-  "salary_min": 138000,
-  "salary_max": 160000
- },
- {
-  "title": "Forward Deployed Engineer",
-  "location": "San Francisco",
-  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/7146dd68-e656-4f79-a76b-647df113a54f/application",
-  "company": "true-talent-solutions-partners",
-  "posted": "2026-12-30T00:47:57.859+00:00",
-  "found": "2026-12-30T00:52:30+00:00",
-  "salary_min": 180000,
-  "salary_max": 200000
- },
- {
-  "title": "Software Engineer",
-  "location": "San Francisco, CA",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002",
-  "company": "lyft",
-  "posted": "2026-12-29T19:36:09-05:00",
-  "found": "2026-12-30T00:37:29+00:00",
-  "salary_min": 138000,
-  "salary_max": 162000
- },
- {
-  "title": "Senior GNSS Software Engineer",
-  "location": "San Jose, California, United States",
-  "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8242604003",
-  "company": "samsungsemiconductor",
-  "posted": "2026-12-29T15:30:15-05:00",
-  "found": "2026-12-30T00:37:29+00:00",
-  "salary_min": 138000,
-  "salary_max": 206000
- },
- {
-  "title": "Field Software Engineer",
-  "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340368007?gh_jid=5340368007",
-  "company": "andurilindustries",
-  "posted": "2026-12-29T19:14:30-05:00",
-  "found": "2026-12-30T00:22:28+00:00",
-  "salary_min": 127000,
-  "salary_max": 170000
- },
- {
-  "title": "Senior Embedded Software Engineer",
-  "location": "Fort Collins, Colorado, United States",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340366007?gh_jid=5340366007",
-  "company": "andurilindustries",
-  "posted": "2026-12-29T19:12:55-05:00",
-  "found": "2026-12-30T00:22:28+00:00",
-  "salary_min": 144000,
-  "salary_max": 217000
- },
- {
-  "title": "Software Engineer",
-  "location": "San Francisco, CA",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/9003091002?gh_jid=9003091002",
-  "company": "lyft",
-  "posted": "2026-12-29T19:16:23-05:00",
-  "found": "2026-12-30T00:17:28+00:00",
-  "salary_min": 194000,
-  "salary_max": 210000
- },
- {
-  "title": "Senior Software Engineer",
-  "location": "San Francisco / New York",
-  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/135c0ef5-c476-42dc-a160-75cbb1a05510/application",
-  "company": "true-talent-solutions-partners",
-  "posted": "2026-12-30T00:15:50.414+00:00",
-  "found": "2026-12-30T00:17:28+00:00",
-  "salary_min": 200000,
-  "salary_max": 240000
- },
- {
-  "title": "Senior Software Engineer",
-  "location": "Bethesda, Maryland, United States",
-  "url": "https://www.zoominfo.com/careers?gh_jid=8993058002",
-  "company": "zoominfo",
-  "posted": "2026-12-29T18:45:21-05:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": 140000,
-  "salary_max": 220000
- },
- {
-  "title": "Senior Software Engineer - Commerce Platform",
-  "location": "NYC / NYC",
-  "url": "https://jobs.ashbyhq.com/suno/16c7d5bf-e43c-4319-bdfc-6a7dbdf58e43/application",
-  "company": "suno",
-  "posted": "2026-03-02T14:15:40.108+00:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": 229000,
-  "salary_max": 300000
- },
- {
-  "title": "Backend Engineer",
-  "location": "Remote - US Only / Remote",
-  "url": "https://jobs.ashbyhq.com/astra/34527903-a744-4039-a43d-0d2272866e56/application",
-  "company": "astra",
-  "posted": "2026-12-29T22:15:17.291+00:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": 125000,
-  "salary_max": 230000
- },
- {
-  "title": "Senior Backend Engineer, Growth",
-  "location": "Remote, US / Remote",
-  "url": "https://jobs.ashbyhq.com/horizon3ai/365934de-404e-4ed1-9cff-5a7569491ddc/application",
-  "company": "horizon3ai",
-  "posted": "2026-12-29T20:13:49.673+00:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": 199000,
-  "salary_max": 230000
- },
- {
-  "title": "Forward Deployed Engineer",
-  "location": "San Francisco",
-  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/a0914fe8-a5e7-4301-af5a-153f9c3655d5/application",
-  "company": "true-talent-solutions-partners",
-  "posted": "2026-12-29T22:46:21.066+00:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": 165000,
-  "salary_max": 250000
- },
- {
-  "title": "Software Engineer, AI Agents",
-  "location": "Remote / Canada (Remote) / United States (Remote) / Remote",
-  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/04d9c2a3-ec30-4ff8-9a94-3c1910ef6f62/application",
-  "company": "true-talent-solutions-partners",
-  "posted": "2026-12-29T22:47:19.868+00:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": 200000,
-  "salary_max": 320000
- },
- {
-  "title": "Forward Deployed Engineer",
-  "location": "San Francisco",
-  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/0012b347-5450-497c-ae39-c6c8ecc9dcde/application",
-  "company": "true-talent-solutions-partners",
-  "posted": "2026-12-29T21:16:21.966+00:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": 150000,
-  "salary_max": 250000
- },
- {
-  "title": "Founding Software Engineer",
-  "location": "San Francisco",
-  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/e089b848-5b5e-499f-8151-16ee9eeafd44/application",
-  "company": "true-talent-solutions-partners",
-  "posted": "2026-12-29T23:18:37.191+00:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": 200000,
-  "salary_max": 250000
- },
- {
-  "title": "Senior Software Engineer, Design",
-  "location": "Remote / Remote",
-  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/aa0e531b-1273-4655-97ef-0142c1fba68e/application",
-  "company": "true-talent-solutions-partners",
-  "posted": "2026-12-29T23:17:44.148+00:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": 150000,
-  "salary_max": 300000
- },
- {
-  "title": "Senior Forward Deployed Engineer, Operate",
-  "location": "United States (Remote) / Remote",
-  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/2cd6c020-c24e-496e-8b41-e30ab153f813/application",
-  "company": "true-talent-solutions-partners",
-  "posted": "2026-12-29T23:19:27.812+00:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": 170000,
-  "salary_max": 205000
- },
- {
-  "title": "Senior Software Engineer, Infrastructure",
-  "location": "Palo Alto",
-  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/738a74e1-9eff-485b-9a4b-4e614d23b5a9/application",
-  "company": "true-talent-solutions-partners",
-  "posted": "2026-12-29T22:18:16.716+00:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": 200000,
-  "salary_max": 300000
- },
- {
-  "title": "Software Engineer, Part-time",
-  "location": "Remote",
-  "url": "https://job-boards.greenhouse.io/aiedu/jobs/5237074007",
-  "company": "aiedu",
-  "posted": "2026-09-15T11:48:28-04:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": null,
-  "salary_max": null
- },
- {
-  "title": "Senior Software Engineer, Radar",
-  "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323616007?gh_jid=5323616007",
-  "company": "andurilindustries",
-  "posted": "2026-12-29T16:02:40-05:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": 144000,
-  "salary_max": 199000
- },
- {
-  "title": "Software Engineer III, Women's Health",
-  "location": "US Remote",
-  "url": "https://job-boards.greenhouse.io/natera/jobs/6239914004",
-  "company": "natera",
-  "posted": "2026-11-04T13:05:15-05:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": 125600,
-  "salary_max": 157000
- },
- {
-  "title": "Senior Software Engineer - AI",
-  "location": "Lehi, Utah, United States",
-  "url": "https://job-boards.greenhouse.io/netdocuments/jobs/5521266008",
-  "company": "netdocuments",
-  "posted": "2026-12-29T17:44:16-05:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": null,
-  "salary_max": null
- },
- {
-  "title": "Software Engineer, New Grad (2027)",
-  "location": "San Francisco",
-  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5211582007",
-  "company": "togetherai",
-  "posted": "2026-09-18T11:45:25-04:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": 150000,
-  "salary_max": 160000
- },
- {
-  "title": "Software Engineer in Test (f/m/d)",
-  "location": "",
-  "url": "https://www.arbeitnow.com/jobs/companies/thinkcellsoftware/software-engineer-in-test-191783",
-  "company": "thinkcellsoftware",
-  "posted": "2026-12-29T21:55:28+00:00",
-  "found": "2026-12-30T00:07:28+00:00",
-  "salary_min": null,
-  "salary_max": null
  }
 ]
